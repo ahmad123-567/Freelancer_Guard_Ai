@@ -103,8 +103,8 @@ with st.sidebar:
         secret_key = ""
     api_key = st.text_input("OpenAI API key", type="password", value=secret_key,
                             help="Leave empty to use Demo mode (rule-based, no AI).")
-    model = st.text_input("Model", value="gpt-4o-mini")
-    base_url = st.text_input("Base URL (optional)", value="",
+    model = st.text_input("Model", value="openai/gpt-oss-120b")
+    base_url = st.text_input("Base URL (optional)", value="https://api.groq.com/openai/v1",
                              help="For OpenAI-compatible providers, e.g. Groq or OpenRouter.")
     demo_forced = st.toggle("Force Demo mode", value=False)
     st.divider()
